@@ -451,12 +451,12 @@ const Footer = () => {
             <div className="flex items-center space-x-3 mb-4">
               <motion.div
                 whileHover={{ scale: 1.05 }}
-                className="p-1.5 rounded-lg bg-gradient-to-br from-blue-500/10 to-cyan-500/10"
+                // className="p-1.5 rounded-lg bg-gradient-to-br from-blue-500/10 to-cyan-500/10" 
               >
                 <img 
                   src="lovable-uploads\18bb5e78-f0b2-4cf7-b6c7-e17d62a79fdf.png" 
                   alt="SVCE Logo" 
-                  className="w-10 h-10 object-contain"
+                  className="w-12 h-12 object-contain rounded-full"
                 />
               </motion.div>
               <div>
